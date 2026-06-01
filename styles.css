@@ -1,0 +1,41 @@
+body {
+    background-color: black;
+    color: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 250px;
+    font-size: larger;
+    align-content: center;
+}
+
+#options {
+    background-color: black;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#options button {
+    border: 2px solid gold;
+    background-color: black;
+    color: gold;
+    padding: 10px 20px;
+    font-size: large;
+    cursor: pointer;
+    width: 200px;
+    
+}
+
+#next {
+    border: 2px solid gold;
+    background-color: black;
+    color: gold;
+    padding: 10px 20px;
+    font-size: large;
+    cursor: pointer;
+    width: 200px;
+    margin-top: 50px;
+}
